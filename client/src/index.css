@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+*{
+   font-family: "Outfit", sans-serif;
+}
+
+@theme{
+  --color-primary: #5044E5;
+}
+
+.reset-tw,.reset-tw *{
+  all: revert !important;
+}
+
+
+.cl-drawerRoot{
+  z-index: 10;
+}
+
+
+/* .reset-tw,
+.reset-tw * {
+  font: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-decoration: none;
+  list-style: none;
+  box-sizing: border-box;
+ 
+}
+
+.cl-drawerRoot { position: fixed; z-index: 40; }  
+.cl-overlay, .cl-modalBackdrop { z-index: 30; }
+ */
+
